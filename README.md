@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Building a multicomponent Flask app  
 [![official JetBrains project](http://jb.gg/badges/official.svg)](https://confluence.jetbrains.com/display/ALL/JetBrains+on+GitHub) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -12,3 +13,7 @@ If you have questions about the course or the tasks, or if you find any errors, 
 
 ## Contribution
 Please be sure to review the [project's contributing guidelines](https://github.com/jetbrains-academy/.github/blob/main/contributing_guidelines.md) to learn how to help the project.
+=======
+# iot-device-api
+loading...
+>>>>>>> ff9d0c08079a6d14c868475fc974dbccb2e708ef
