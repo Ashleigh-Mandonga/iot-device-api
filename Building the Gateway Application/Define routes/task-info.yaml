@@ -11,9 +11,9 @@ files:
           offset: 186
         initialized_from_dependency: false
         encrypted_possible_answer: NC91a1k+9PvbrKB6PDPkhATk7NR4+8ScLVsEfJbte46VBUdEofSkk04LD0cjAV6U43E2Mo8iaIKciO1mFIvRmA==
-        selected: false
-        status: Unchecked
-      - offset: 289
+        selected: true
+        status: Solved
+      - offset: 345
         length: 30
         placeholder_text: "# TODO: add a route for DELETE"
         initial_state:
@@ -22,8 +22,8 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: NC91a1k+9PvbrKB6PDPkhATk7NR4+8ScLVsEfJbte46VBUdEofSkk04LD0cjAV6U2M7GOKID7aLjY1U4IU36Rw==
         selected: false
-        status: Unchecked
-      - offset: 381
+        status: Solved
+      - offset: 476
         length: 28
         placeholder_text: "# TODO: add a route for POST"
         initial_state:
@@ -32,8 +32,8 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: NC91a1k+9PvbrKB6PDPkhB1GmPwkq1oSDz6tLyGAdBYW8PDsmiuWNfovQM/1Iehp
         selected: false
-        status: Unchecked
-      - offset: 460
+        status: Solved
+      - offset: 609
         length: 27
         placeholder_text: "# TODO: add a route for PUT"
         initial_state:
@@ -42,7 +42,7 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: NC91a1k+9PvbrKB6PDPkhATk7NR4+8ScLVsEfJbte46VBUdEofSkk04LD0cjAV6UWCMbHrPBLu9VMy8kHe0wvg==
         selected: false
-        status: Unchecked
+        status: Solved
     learner_created: false
   - name: tests/test_task.py
     visible: false
@@ -71,5 +71,8 @@ files:
   - name: invsys/requirements.txt
     visible: true
     learner_created: false
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 17 Feb 2026 23:37:36 UTC"
 record: -1

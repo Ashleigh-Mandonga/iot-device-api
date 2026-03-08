@@ -36,10 +36,11 @@ def delete_device(item_id):
 def post_device():
     # Get the payload from our incoming request
     payload = request.get_json(force=True)
-    # TODO: make the post request to invsys
+    # make the post request to invsys, forwarding the payload
+    response = requests.post('http://invsys:5000/items', json=payload)
 
     # Forward the response back to the client
-    return # TODO
+    return Response(response.content, response.status_code)
 
 
 @app.route('/items/<string:item_id>', methods=['PUT'])
